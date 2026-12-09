@@ -1,0 +1,20 @@
+<div class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Home</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">{{page_heading}}</span>
+  </nav>
+
+  <article class="trust-page glass-panel">
+    <header class="trust-header">
+      <span class="pill pill-accent">Publication Info</span>
+      <h1 class="trust-title">{{page_heading}}</h1>
+      <p class="trust-subtitle">{{page_subtitle}}</p>
+      <p class="trust-updated">Last updated: <time datetime="{{updated_iso}}">{{updated_human}}</time></p>
+    </header>
+
+    <div class="article-body trust-body">
+      {{body_html}}
+    </div>
+  </article>
+</div>

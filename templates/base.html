@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="{{language}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{page_title}}</title>
+  <meta name="description" content="{{meta_description}}">
+  <meta name="robots" content="{{robots_meta}}">
+  <link rel="canonical" href="{{canonical_url}}">
+  <link rel="alternate" type="application/rss+xml" title="{{site_name}} RSS Feed" href="{{base_url}}/rss.xml">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#090d16">
+
+  <!-- Open Graph -->
+  <meta property="og:site_name" content="{{site_name}}">
+  <meta property="og:title" content="{{og_title}}">
+  <meta property="og:description" content="{{meta_description}}">
+  <meta property="og:type" content="{{og_type}}">
+  <meta property="og:url" content="{{canonical_url}}">
+  <meta property="og:image" content="{{og_image}}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{og_title}}">
+  <meta name="twitter:description" content="{{meta_description}}">
+  <meta name="twitter:image" content="{{og_image}}">
+
+  <link rel="stylesheet" href="/style.css">
+  {{head_extra}}
+  {{json_ld}}
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="{{site_name}} Home">
+        <span class="brand-mark" aria-hidden="true">SW</span>
+        <span class="brand-text">
+          <span class="brand-name">{{site_name}}</span>
+          <span class="brand-tag">Practical Money &amp; Career Habits</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary categories">
+        <ul class="nav-list">
+          {{nav_links}}
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container ad-wrapper">
+    <aside class="ad-slot top-banner" aria-label="Advertisement">
+      {{ad_top_banner}}
+    </aside>
+  </div>
+
+  <main id="main-content" class="site-main">
+    {{content}}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a class="brand footer-brand" href="/">
+          <span class="brand-mark" aria-hidden="true">SW</span>
+          <span class="brand-name">{{site_name}}</span>
+        </a>
+        <p class="footer-tagline">{{tagline}}</p>
+        <p class="footer-disclaimer">{{disclaimer}}</p>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-heading">Categories</h2>
+        <ul class="footer-links">
+          {{footer_category_links}}
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-heading">Trust &amp; Standards</h2>
+        <ul class="footer-links">
+          {{footer_trust_links}}
+          <li><a href="/rss.xml">RSS Feed</a></li>
+          <li><a href="/sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; {{current_year}} {{copyright_holder}}. Educational personal finance &amp; career reporting.</p>
+      <p>Questions or corrections: <a href="mailto:{{contact_email}}">{{contact_email}}</a></p>
+    </div>
+  </footer>
+</body>
+</html>

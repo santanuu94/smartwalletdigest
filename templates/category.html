@@ -1,0 +1,34 @@
+<div class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Home</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">{{category_name}}</span>
+  </nav>
+
+  <header class="archive-header glass-panel">
+    <span class="pill pill-accent">Category Archive</span>
+    <h1 class="archive-title">{{category_name}}</h1>
+    <p class="archive-description">{{category_description}}</p>
+    <p class="archive-count">{{post_count_label}}</p>
+  </header>
+
+  <div class="category-layout">
+    <section aria-label="Articles in {{category_name}}">
+      <div class="card-grid category-grid">
+        {{category_cards}}
+      </div>
+    </section>
+
+    <aside class="article-sidebar" aria-label="Sidebar">
+      <div class="ad-slot sidebar-ad">
+        {{ad_sidebar}}
+      </div>
+      <div class="glass-panel sidebar-card">
+        <h3>Browse Other Topics</h3>
+        <ul class="sidebar-link-list">
+          {{other_categories}}
+        </ul>
+      </div>
+    </aside>
+  </div>
+</div>

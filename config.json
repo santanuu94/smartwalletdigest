@@ -1,0 +1,89 @@
+{
+  "site_name": "SmartWallet Digest",
+  "tagline": "Practical Personal Finance, Side Hustles & Smart Money Habits",
+  "description": "Actionable, jargon-free guides on everyday budgeting, realistic side hustles, remote career growth, and smart consumer spending.",
+  "base_url": "https://smartwalletdigest.com",
+  "contact_email": "editorial@smartwalletdigest.com",
+  "language": "en-US",
+  "rss_language": "en-us",
+  "copyright_holder": "SmartWallet Digest",
+  "logo_url": "https://smartwalletdigest.com/logo.svg",
+  "default_author": {
+    "name": "Maya Lin",
+    "role": "Senior Personal Finance Editor",
+    "bio": "Maya covers everyday budgeting systems, household cash-flow habits, and practical ways to cut hidden recurring expenses without rigid spreadsheets.",
+    "url": "/about/"
+  },
+  "authors": {
+    "Maya Lin": {
+      "role": "Senior Personal Finance Editor",
+      "bio": "Maya covers everyday budgeting systems, household cash-flow habits, and practical ways to cut hidden recurring expenses without rigid spreadsheets."
+    },
+    "Devon Brooks": {
+      "role": "Freelance & Side Economy Contributor",
+      "bio": "Devon writes about realistic service-based side hustles, client onboarding, and pricing freelance skills sustainably alongside a full-time schedule."
+    },
+    "Elena Patel": {
+      "role": "Workplace & Remote Career Editor",
+      "bio": "Elena reports on remote job search workflows, skills-based hiring, internship pipelines, and practical salary negotiation strategies."
+    },
+    "Jordan Vance": {
+      "role": "Consumer Research & Smart Buying Writer",
+      "bio": "Jordan tests retail pricing patterns, warranty terms, and everyday household purchasing strategies to help readers avoid marketing traps."
+    }
+  },
+  "categories": [
+    {
+      "slug": "saving-budgeting",
+      "name": "Saving & Budgeting Hacks",
+      "short_name": "Saving & Budgeting",
+      "description": "Practical systems for tracking cash flow, trimming recurring expenses, and building an everyday financial buffer."
+    },
+    {
+      "slug": "side-hustles",
+      "name": "Side Hustles & Freelance Skills",
+      "short_name": "Side Hustles",
+      "description": "Skill-based ways to earn extra income on nights and weekends, price client work fairly, and avoid low-return gigs."
+    },
+    {
+      "slug": "career-remote-work",
+      "name": "Career, Internships & Remote Work",
+      "short_name": "Career & Remote",
+      "description": "Actionable strategies for landing remote roles, standing out in internship applications, and negotiating total compensation."
+    },
+    {
+      "slug": "smart-buying",
+      "name": "Consumer Smart Buying & Deals",
+      "short_name": "Smart Buying",
+      "description": "Evidence-based purchasing tactics, seasonal price tracking, and ways to spot hidden fees and retail markups."
+    }
+  ],
+  "trust_pages": [
+    {
+      "slug": "about",
+      "title": "About Us"
+    },
+    {
+      "slug": "editorial-policy",
+      "title": "Editorial Policy"
+    },
+    {
+      "slug": "privacy-policy",
+      "title": "Privacy Policy"
+    },
+    {
+      "slug": "contact",
+      "title": "Contact Us"
+    }
+  ],
+  "ads": {
+    "enabled": false,
+    "publisher_id": "ca-pub-0000000000000000",
+    "slots": {
+      "top_banner": "0000000001",
+      "in_article": "0000000002",
+      "sidebar": "0000000003"
+    }
+  },
+  "disclaimer": "Educational Information Only: SmartWallet Digest publishes practical personal finance education, career guidance, and consumer spending research. Content is provided for general informational purposes and does not constitute regulated investment, tax, legal, or personalized financial advice."
+}

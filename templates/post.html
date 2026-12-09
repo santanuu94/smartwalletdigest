@@ -1,0 +1,96 @@
+<div class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Home</a>
+    <span aria-hidden="true">/</span>
+    <a href="/{{category_slug}}/">{{category_name}}</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">{{post_title}}</span>
+  </nav>
+
+  <div class="article-layout">
+    <article class="article-main">
+      <header class="article-header">
+        <a class="pill pill-accent" href="/{{category_slug}}/">{{category_name}}</a>
+        <h1 class="article-title">{{post_title}}</h1>
+        <p class="hook-summary">{{hook_summary}}</p>
+
+        <div class="article-meta">
+          <div class="author-inline">
+            <span class="author-avatar" aria-hidden="true">{{author_initials}}</span>
+            <div>
+              <span class="author-name-meta">By <strong>{{author_name}}</strong></span>
+              <span class="meta-subline">
+                <time datetime="{{published_iso}}">Published {{published_human}}</time>
+                <span aria-hidden="true">&middot;</span>
+                <time datetime="{{updated_iso}}">Updated {{updated_human}}</time>
+                <span aria-hidden="true">&middot;</span>
+                <span>{{read_time}} min read</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero-figure">
+          <img
+            src="{{image_url}}"
+            alt="{{image_alt}}"
+            width="1200"
+            height="675"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
+          >
+          <figcaption class="hero-caption">{{image_credit}}</figcaption>
+        </figure>
+      </header>
+
+      <section class="takeaways-box glass-panel" aria-labelledby="takeaways-heading">
+        <h2 id="takeaways-heading" class="takeaways-title">Key Takeaways</h2>
+        <ul class="takeaways-list">
+          {{key_takeaways_html}}
+        </ul>
+      </section>
+
+      <aside class="ad-slot in-article-ad" aria-label="Advertisement">
+        {{ad_in_article}}
+      </aside>
+
+      <div class="article-body">
+        {{body_html}}
+      </div>
+
+      <div class="article-tags" aria-label="Article topics">
+        {{tags_html}}
+      </div>
+
+      <aside class="financial-disclaimer" aria-label="Financial disclaimer">
+        <strong>Editorial &amp; Non-Advisory Notice:</strong> {{disclaimer}}
+      </aside>
+
+      <section class="author-box glass-panel" aria-label="About the author">
+        <div class="author-avatar author-avatar-lg" aria-hidden="true">{{author_initials}}</div>
+        <div>
+          <p class="author-role">{{author_role}}</p>
+          <h2 class="author-box-name">{{author_name}}</h2>
+          <p class="author-bio">{{author_bio}}</p>
+        </div>
+      </section>
+    </article>
+
+    <aside class="article-sidebar" aria-label="Sidebar">
+      <div class="ad-slot sidebar-ad sticky-ad">
+        {{ad_sidebar}}
+      </div>
+    </aside>
+  </div>
+
+  <section class="related-section" aria-labelledby="related-heading">
+    <div class="section-header">
+      <h2 id="related-heading" class="section-title">Continue Reading</h2>
+      <a class="text-link" href="/{{category_slug}}/">More in {{category_short_name}} &rarr;</a>
+    </div>
+    <div class="card-grid related-grid">
+      {{related_posts_html}}
+    </div>
+  </section>
+</div>

@@ -1,0 +1,40 @@
+<div class="container">
+  <section class="hero-section" aria-labelledby="hero-heading">
+    <div class="section-label-row">
+      <span class="pill pill-accent">Featured Guide</span>
+      <span class="section-kicker">Updated Daily Playbooks</span>
+    </div>
+    {{featured_hero}}
+  </section>
+
+  <section class="latest-section" aria-labelledby="latest-heading">
+    <div class="section-header">
+      <div>
+        <h2 id="latest-heading" class="section-title">Latest Stories</h2>
+        <p class="section-subtitle">Practical systems for keeping more of what you earn—without hype or guesswork.</p>
+      </div>
+      <a class="text-link" href="/rss.xml">Subscribe via RSS &rarr;</a>
+    </div>
+    <div class="card-grid">
+      {{latest_grid}}
+    </div>
+  </section>
+
+  <div class="home-layout-with-sidebar">
+    <div class="category-showcase-col">
+      {{category_sections}}
+    </div>
+
+    <aside class="home-sidebar" aria-label="Sidebar">
+      <div class="ad-slot sidebar-ad">
+        {{ad_sidebar}}
+      </div>
+      <div class="glass-panel sidebar-card">
+        <span class="pill">Editorial Standard</span>
+        <h3>No Stock Tips. No Hype.</h3>
+        <p>Every guide focuses on controllable everyday habits: cash-flow clarity, skill-based side income, remote work readiness, and smarter consumer spending.</p>
+        <a class="btn-secondary" href="/editorial-policy/">Read Our Editorial Policy</a>
+      </div>
+    </aside>
+  </div>
+</div>
