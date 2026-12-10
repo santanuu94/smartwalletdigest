@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<!-- <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://smartwalletdigest.com/</loc>
@@ -78,4 +78,88 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
+</urlset> -->
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://smartwalletdigest.shawsantanu94.workers.dev/</loc>
+    <lastmod>2026-12-09T08:30:00Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://smartwalletdigest.shawsantanu94.workers.dev/saving-budgeting/</loc>
+    <lastmod>2026-12-09T08:30:00Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://smartwalletdigest.shawsantanu94.workers.dev/side-hustles/</loc>
+    <lastmod>2026-12-08T10:15:00Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://smartwalletdigest.shawsantanu94.workers.dev/career-remote-work/</loc>
+    <lastmod>2026-12-07T14:00:00Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://smartwalletdigest.shawsantanu94.workers.dev/smart-buying/</loc>
+    <lastmod>2026-12-06T11:45:00Z</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://smartwalletdigest.shawsantanu94.workers.dev/about/</loc>
+    <lastmod>2026-12-09T09:00:00Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smartwalletdigest.shawsantanu94.workers.dev/contact/</loc>
+    <lastmod>2026-12-09T09:00:00Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smartwalletdigest.shawsantanu94.workers.dev/editorial-policy/</loc>
+    <lastmod>2026-12-09T09:00:00Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smartwalletdigest.shawsantanu94.workers.dev/privacy-policy/</loc>
+    <lastmod>2026-12-09T09:00:00Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://smartwalletdigest.shawsantanu94.workers.dev/articles/hidden-subscription-audit/</loc>
+    <lastmod>2026-12-09T08:30:00Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://smartwalletdigest.shawsantanu94.workers.dev/articles/weekend-freelance-skills-pricing-guide/</loc>
+    <lastmod>2026-12-08T10:15:00Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://smartwalletdigest.shawsantanu94.workers.dev/articles/remote-job-application-portfolio-checklist/</loc>
+    <lastmod>2026-12-07T14:00:00Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://smartwalletdigest.shawsantanu94.workers.dev/articles/unit-pricing-retail-shrinkflation-playbook/</loc>
+    <lastmod>2026-12-06T11:45:00Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
 </urlset>
+```
