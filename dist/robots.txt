@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://smartwalletdigest.com/sitemap.xml
+Sitemap: https://smartwalletdigest.shawsantanu94.workers.dev/sitemap.xml
